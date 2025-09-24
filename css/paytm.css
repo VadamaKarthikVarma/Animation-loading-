@@ -1,0 +1,105 @@
+/* Base styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Section container */
+._12lT- {
+  padding: 2rem;
+}
+
+/* Centered content */
+._3YN8v {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Flex layout for the two blocks */
+._3ZLHC {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+/* Recharge and Bill Payment blocks */
+._3eShz {
+  flex: 1 1 48%;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Section title */
+._3vZqm {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #002970;
+  margin-bottom: 0.5rem;
+}
+
+/* Icon grid */
+.UZb4F {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Individual icon card */
+.w4Whb {
+  flex: 1 1 45%;
+  background-color: #f0f4f8;
+  border-radius: 8px;
+  text-align: center;
+  padding: 1rem;
+  text-decoration: none;
+  color: #333;
+  transition: transform 0.2s ease;
+}
+
+.w4Whb:hover {
+  transform: scale(1.05);
+}
+
+/* Icon image */
+.w4Whb img {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 0.5rem;
+}
+
+/* Icon label */
+.w4Whb span {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Promo banner image */
+._1xuHP img {
+  width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  ._3ZLHC {
+    flex-direction: column;
+  }
+
+  ._3eShz {
+    flex: 1 1 100%;
+  }
+
+  .w4Whb {
+    flex: 1 1 100%;
+  }
+}

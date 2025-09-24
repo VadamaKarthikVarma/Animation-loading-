@@ -1,0 +1,64 @@
+.container {
+    /* width: 100vw;
+    height: 100vh; */
+    background-color: #000;
+    gap: 10px;
+}
+
+img {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 3px solid #fff;
+    animation: animate 2s linear infinite;
+}
+
+.ig1 {
+    animation: ani1 2s linear infinite;
+    position: absolute;
+    top: 125px;
+    left: 48%;
+
+}
+
+.ig2 {
+    animation: ani2 2s linear infinite;
+    position: absolute;
+    top: 200px;
+    right: 450px;
+}
+
+
+.ig3 {
+    animation: ani3 2s linear infinite;
+    position: absolute;
+    bottom: 200px;
+    right: 450px;
+
+}
+
+.ig4 {
+    animation: ani4 2s linear infinite;
+    position: absolute;
+    bottom: 125px;
+    left: 48%;
+
+}
+
+.ig5 {
+    animation: ani5 2s linear infinite;
+    position: absolute;
+    bottom: 250px;
+    left: 450px;
+
+}
+
+.ig6 {
+    animation: ani6 2s linear infinite;
+    position: absolute;
+    top: 200px;
+    left: 450px;
+}
